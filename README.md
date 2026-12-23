@@ -50,6 +50,12 @@ must choose retry behavior based on the adapter's documented provider semantics.
 This package includes no SMTP server, cloud email SDK, template rendering, tracking, queue, or
 provider adapter. The public API is in alpha and not stable.
 
+## Compatibility and upgrades
+
+The package supports Python 3.11 through 3.14. Its public API may change before 1.0, so review the
+[changelog](CHANGELOG.md) when upgrading between alpha releases and pin a version range that matches
+the application's release policy.
+
 ## Documentation
 
 The package-specific guides cover [architecture](docs/architecture/overview.md), [operations and security](docs/operations/README.md), and [development](docs/development/README.md), with [security guidance](docs/security/overview.md). The [documentation index](docs/README.md) links to the full package overview and project policies.
