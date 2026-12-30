@@ -3,11 +3,7 @@
 `orbit-email` provides a provider-neutral asynchronous message and sender contract. The package
 uses only Python's standard library and does not choose an SMTP server or email service:
 
-From the Orbit workspace root, install the package with:
-
-```bash
-python -m pip install -e ./orbit-email
-```
+Install the package from the source configured for your application.
 
 Build `EmailMessage` values from `EmailAddress` mailboxes, then pass them to an `EmailSender`
 adapter:
